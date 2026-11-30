@@ -61,7 +61,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .aviso-linha .toque { margin-left: auto; }
 
 /* ---------- Postos ---------- */
-#mapa { position: absolute; inset: 0 0 calc(-1 * var(--nav)) 0; background: var(--fundo-mapa); }
+#mapa, #mapa.maplibregl-map { position: absolute; inset: 0 0 calc(-1 * var(--nav)) 0; background: var(--fundo-mapa); } /* a biblioteca põe position:relative, que zera a altura */
 #mapa .maplibregl-ctrl-attrib { font-size: 10px; background: rgba(255,255,255,.7); }
 #mapa .maplibregl-ctrl-bottom-right { bottom: calc(var(--nav) + 280px); }
 .veu { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--topo) + 184px); background: linear-gradient(180deg, #F5F5F7 0%, rgba(245,245,247,.9) 52%, rgba(245,245,247,0) 100%); pointer-events: none; z-index: 5; }

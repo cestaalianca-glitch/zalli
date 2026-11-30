@@ -1,6 +1,6 @@
-// Zalli: guarda o app e o último arquivo de postos para abrir sem internet.
-// O mapa (OpenFreeMap) e a FIPE não são guardados aqui: dependem de internet.
-const VERSAO = 'zalli-v1';
+﻿// Zalli: guarda o app e o Ãºltimo arquivo de postos para abrir sem internet.
+// O mapa (OpenFreeMap) e a FIPE nÃ£o sÃ£o guardados aqui: dependem de internet.
+const VERSAO = 'zalli-v2';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.webmanifest', 'css/zalli.css',
   'js/app.js', 'js/regras.js', 'js/util.js', 'js/postos.js', 'js/garagem.js', 'js/clube.js',
@@ -16,8 +16,8 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return; // mapa e FIPE vão direto à internet
-  if (url.pathname.endsWith('/data/postos.json')) { // dados: tenta a internet; sem ela, o último salvo
+  if (e.request.method !== 'GET' || url.origin !== location.origin) return; // mapa e FIPE vÃ£o direto Ã  internet
+  if (url.pathname.endsWith('/data/postos.json')) { // dados: tenta a internet; sem ela, o Ãºltimo salvo
     e.respondWith(fetch(e.request).then(r => { const c = r.clone(); caches.open(VERSAO).then(k => k.put('data/postos.json', c)); return r; })
       .catch(() => caches.match('data/postos.json')));
     return;
