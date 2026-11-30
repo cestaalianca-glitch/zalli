@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zalli</title>
+<meta name="description" content="Preços de combustíveis em Londrina e a gestão do seu carro.">
+<meta name="theme-color" content="#F5F5F7">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Zalli">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/icones/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/icones/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/zalli.css">
+</head>
+<body>
+<div id="app">
+  <section id="tela-garagem" class="tela" hidden></section>
+  <section id="tela-postos" class="tela" hidden></section>
+  <section id="tela-clube" class="tela" hidden></section>
+
+  <nav class="barra" aria-label="Navegação principal">
+    <a href="#garagem" data-aba="garagem">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 4l9 6.5"/><path d="M5 9.2V20h14V9.2"/><path d="M8.5 20v-6.5h7V20"/><path d="M8.5 16.8h7"/></svg>
+      <span>Minha Garagem</span>
+    </a>
+    <a href="#postos" data-aba="postos" class="centro">
+      <span class="bola"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V6.5A2.5 2.5 0 0 1 7.5 4h4A2.5 2.5 0 0 1 14 6.5V20"/><path d="M3.5 20h12"/><path d="M7.5 8h4v3.5h-4z"/><path d="M14 11h1.5a1.5 1.5 0 0 1 1.5 1.5v3.25a1.5 1.5 0 0 0 3 0V9.5L17.5 7"/></svg></span>
+      <span>Postos</span>
+    </a>
+    <a href="#clube" data-aba="clube">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M9.2 14.8l5.6-5.6"/><circle cx="9.4" cy="9.4" r="1.1"/><circle cx="14.6" cy="14.6" r="1.1"/></svg>
+      <span>Zalli Club</span>
+    </a>
+  </nav>
+  <div id="camada"></div>
+</div>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

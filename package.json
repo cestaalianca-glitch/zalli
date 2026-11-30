@@ -1,0 +1,10 @@
+{
+  "name": "zalli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zalli: preços de combustíveis em Londrina e gestão do veículo (prévia PWA).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test testes/"
+  }
+}
